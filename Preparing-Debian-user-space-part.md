@@ -3,7 +3,7 @@
 Выполняется на работающем MBL по [этому мануалу](http://www.debian.org/releases/stable/i386/apds03.html.en). Устанавливаем `debootstrap` (единственный пакет, который придётся ставить в хост систему. Учитывая, что он представляет собой лишь набор скриптов прошивке мы не навредим) и подготавливаем образ будущей системы:
 ```
 wget --no-check-certificate https://github.com/MyBookLive/chroot/raw/master/debootstrap_1.0.48%2Bdeb7u4_all.deb
-dpkg -i ./debootstrap_1.0.48+deb7u4_all.deb
+dpkg -i ./debootstrap_1.0.10lenny1_all.deb
 ln -sf /usr/share/debootstrap/scripts/sid /usr/share/debootstrap/scripts/wheezy
 debootstrap --arch powerpc wheezy /DataVolume/debinst http://ftp.us.debian.org/debian
 ```
